@@ -3,30 +3,33 @@
   "sources": {
     "andrej-kolic/playbook": {
       "requestedRef": "main",
-      "resolvedRef": "59fb796da6c057cb4b93c22415e4124f7f68e3df",
-      "resolvedAt": "2026-10-09T14:20:39.831Z",
+      "resolvedRef": "cdebcf3dfe646031db96f8b4b79a43c86d63d596",
+      "resolvedAt": "2026-12-27T16:11:16.202Z",
       "skills": {},
       "rules": {
+        "code-comments": {
+          "integrity": "sha256-2978e8b8095f4c8b94a7f3b7051802e17dc031c9a26bb60160d9e0fee2db92eb"
+        },
         "concision": {
-          "integrity": "sha256-c27880df58a1ba6ecab574a0a0b23383bee9d2d8d02932d5c451b97f9e822eb4"
+          "integrity": "sha256-468131eb1c0c5bbbedc6ad638ecd464661708f8a8d3c5c5589690522305f3a56"
         },
         "conversation-style": {
-          "integrity": "sha256-4a200ed6620bd75c9891a98b997c80c5ff0adf03dedc0a68f31e5f9351727b9f"
+          "integrity": "sha256-067ef4b38fc6ca4a493310e68730962b41da6bfb9d75c81592baec0cf605cb1f"
+        },
+        "decisions": {
+          "integrity": "sha256-f806a426effef968095c89f60a7a69a0894c367582d0e33ab0f0f35da9656354"
         },
         "documentation": {
-          "integrity": "sha256-a86b03dfe9f196f65c56f697c195890be310ba6b80d10fa6db26a468d9c0188a"
+          "integrity": "sha256-acf1c827613640efbe42d57e90678e1a94452ecd97c13d9bacac947b4ea0dad9"
         },
         "git": {
-          "integrity": "sha256-82e8404b586db20d5fe6907c8940f221232f73b7dc3f1776f0d1c6f7ef74b935"
-        },
-        "jsdoc": {
-          "integrity": "sha256-ea742976a8dee2b9f267e4b277a8818af14ac82e76906d9533286d7f017f5ec0"
+          "integrity": "sha256-e5d888bf2d07ce3c63272ca037e0992cac09cfa9361ca21b7f1687b4836c4e7e"
         },
         "security": {
-          "integrity": "sha256-70883cecaed88aba5113b19ff79e1a4672fad237296be1e0ec1a0e52669b308e"
+          "integrity": "sha256-60a818406dffaf2da15b6f875bf3b4ad5ba400ab28fedde4c4d827e29b311de0"
         },
         "testing": {
-          "integrity": "sha256-59a3092e30aca31c0a0afad1312cea14a5129c9a07ca98fad12089bc841333bd"
+          "integrity": "sha256-89f082c22c9add0a29228006029e23fcc981e492c0d9d1644d810488e1e5076f"
         }
       },
       "ruleSelection": [
@@ -34,11 +37,12 @@
       ],
       "rulesPath": ".rulesync/rules",
       "resolvedRuleNames": [
+        "code-comments",
         "concision",
         "conversation-style",
+        "decisions",
         "documentation",
         "git",
-        "jsdoc",
         "security",
         "testing"
       ]
